@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Speed CAPTCHA demo</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+      <h1>Speed CAPTCHA demo</h1>
+      <p>Your device will find a SHA-256 proof. Slower devices may take longer.</p>
+      <button id="start">Start challenge</button>
+      <p id="status" role="status" aria-live="polite">Ready.</p>
+      <progress id="progress" max="1" value="0" hidden></progress>
+      <p class="note">
+        Demo only; proof-of-work is not an accessible or production-ready CAPTCHA.
+      </p>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
